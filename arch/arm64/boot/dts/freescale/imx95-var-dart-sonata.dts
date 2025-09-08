@@ -368,7 +368,7 @@
 		interrupt-parent = <&gpio5>;
 		interrupts = <17 IRQ_TYPE_LEVEL_LOW>;
 
-		pcie2-sel-hog {
+		pcie2_sel_hog: pcie2-sel-hog {
 			gpio-hog;
 			gpios = <6 GPIO_ACTIVE_HIGH>;
 			output-low;
