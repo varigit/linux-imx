@@ -12,6 +12,10 @@
 	status = "disabled";
 };
 
+&carrier_tpm_reset {
+	status = "disabled";
+};
+
 &st33ktpm2xi2c {
 	status = "disabled";
 };
