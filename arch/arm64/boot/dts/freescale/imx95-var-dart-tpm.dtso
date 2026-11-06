@@ -1,0 +1,25 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/*
+ * Device tree overlay to support the DART-MX95 SoM
+ * equipped with TPM 2.0.
+ *
+ * Copyright 2026 Variscite Ltd.
+ */
+
+/dts-v1/;
+/plugin/;
+
+&st33ktpm2xi2c {
+	status = "disabled";
+};
+
+&lpi2c8 {
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	st33ktpm2i: st33ktpm2i@2f {
+		compatible = "tcg,tpm-tis-i2c";
+		reg = <0x2f>;
+		status = "okay";
+	};
+};
