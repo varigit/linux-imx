@@ -1711,6 +1711,15 @@ dtb-$(CONFIG_ARCH_MXC) += imx95-var-dart-v2-sonata-m7.dtb
 imx95-var-dart-v2-sonata-neutron-dtbs := imx95-var-dart-v2-sonata.dtb imx95-var-dart-neutron.dtbo
 dtb-$(CONFIG_ARCH_MXC) += imx95-var-dart-v2-sonata-neutron.dtb
 
+imx95-var-dart-v2-tpm-sonata-dtbs := imx95-var-dart-v2-sonata.dtb imx95-var-dart-tpm.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx95-var-dart-v2-tpm-sonata.dtb
+
+imx95-var-dart-v2-tpm-sonata-neutron-dtbs := imx95-var-dart-v2-tpm-sonata.dtb imx95-var-dart-neutron.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx95-var-dart-v2-tpm-sonata-neutron.dtb
+
+imx95-var-dart-v2-tpm-sonata-m7-dtbs := imx95-var-dart-v2-sonata-m7.dtb imx95-var-dart-tpm.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx95-var-dart-v2-tpm-sonata-m7.dtb
+
 dtb-$(CONFIG_ARCH_S32) += s32g274a-evb.dtb
 dtb-$(CONFIG_ARCH_S32) += s32g274a-rdb2.dtb
 dtb-$(CONFIG_ARCH_S32) += s32g399a-rdb3.dtb
