@@ -14,7 +14,7 @@
 #include "imx8mn-var-som-wifi-bt-iw61x.dtsi"
 
 / {
-	model = "Variscite VAR-SOM-MX8MN Symphony evaluation board";
+	model = "Variscite VAR-SOM-MX8M-NANO on Symphony-Board";
 	compatible = "variscite,var-som-mx8mn-symphony", "variscite,var-som-mx8mn", "fsl,imx8mn";
 
 	chosen {
