@@ -312,7 +312,7 @@
 
 	/* TPM */
 	st33ktpm2xi2c: st33ktpm2xi2c@2e {
-		compatible = "infineon,slb9673";
+		compatible = "st,st33ktpm2xi2c", "tcg,tpm-tis-i2c";
 		label = "tpm";
 		reg = <0x2e>;
 		/*
