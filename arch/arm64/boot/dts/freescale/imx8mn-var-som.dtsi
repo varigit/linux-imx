@@ -41,6 +41,7 @@
 		regulator-enable-ramp-delay = <20000>;
 		gpio = <&gpio2 9 GPIO_ACTIVE_HIGH>;
 		enable-active-high;
+		regulator-boot-on;
 	};
 
 	reg_3v3_fixed: regulator-3v3-fixed {
