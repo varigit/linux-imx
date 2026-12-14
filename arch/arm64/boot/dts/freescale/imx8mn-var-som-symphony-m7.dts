@@ -4,7 +4,7 @@
  * Copyright 2019-2026 Variscite Ltd.
  */
 
-#include "imx8mn-var-som-symphony.dts"
+#include "imx8mn-var-som-symphony-2.0.dts"
 #include "imx8mn-var-m7.dtsi"
 
 / {

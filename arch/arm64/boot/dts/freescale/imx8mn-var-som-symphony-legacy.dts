@@ -3,7 +3,7 @@
  * Copyright 2026 Variscite Ltd.
  */
 
-#include "imx8mn-var-som-symphony.dts"
+#include "imx8mn-var-som-symphony-2.0.dts"
 #include "imx8mn-var-som-wifi-brcm-legacy.dtsi"
 
 &bluetooth_iw61x {
