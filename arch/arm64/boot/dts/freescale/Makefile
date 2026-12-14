@@ -382,6 +382,12 @@ imx8mn-var-som-wbe-symphony-dtbs := \
 	imx8mn-var-som-wbe-symphony-2.0.dtb \
 	imx8mn-var-som-symphony-2.1.dtbo
 dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-wbe-symphony.dtb
+
+imx8mn-var-som-wbe-symphony-m7-dtbs := \
+	imx8mn-var-som-wbe-symphony-2.0-m7.dtb \
+	imx8mn-var-som-symphony-2.1.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-wbe-symphony-m7.dtb
+
 dtb-$(CONFIG_ARCH_MXC) += imx8mn-venice-gw7902.dtb
 
 imx8mn-tqma8mqnl-mba8mx-lvds-tm070jvhg33-dtbs += imx8mn-tqma8mqnl-mba8mx.dtb imx8mn-tqma8mqnl-mba8mx-lvds-tm070jvhg33.dtbo
