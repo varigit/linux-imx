@@ -344,11 +344,11 @@ dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-symphony-2.0.dtb
 dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-symphony-legacy.dtb
 dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-symphony-2.0-m7.dtb
 
-imx8mn-var-som-1.x-symphony-dtbs := \
+imx8mn-var-som-1.x-symphony-2.0-dtbs := \
 	imx8mn-var-som-symphony-2.0.dtb imx8mn-var-som-1.x.dtbo
 imx8mn-var-som-1.x-symphony-m7-dtbs := \
 	imx8mn-var-som-symphony-2.0-m7.dtb imx8mn-var-som-1.x.dtbo
-dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-1.x-symphony.dtb \
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-1.x-symphony-2.0.dtb \
 			  imx8mn-var-som-1.x-symphony-m7.dtb
 
 imx8mn-var-som-wbe-symphony-dtbs := \
