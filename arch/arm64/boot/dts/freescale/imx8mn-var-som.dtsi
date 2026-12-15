@@ -6,6 +6,7 @@
  */
 
 #include "imx8mn.dtsi"
+#include "imx8mn-android.dtsi"
 
 / {
 	model = "Variscite VAR-SOM-MX8M-NANO module";
