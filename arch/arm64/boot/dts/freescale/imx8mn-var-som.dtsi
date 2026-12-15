@@ -8,7 +8,7 @@
 #include "imx8mn.dtsi"
 
 / {
-	model = "Variscite VAR-SOM-MX8MN module";
+	model = "Variscite VAR-SOM-MX8M-NANO module";
 	compatible = "variscite,var-som-mx8mn", "fsl,imx8mn";
 
 	clk40m: oscillator {
