@@ -1191,6 +1191,8 @@ dtb-$(CONFIG_ARCH_MXC) += imx95-var-dart-sonata.dtb \
 			   imx95-var-dart-sonata-m7.dtb \
 			   imx95-var-dart-sonata-vcam-5640s-1st.dtb
 
+dtb-$(CONFIG_ARCH_MXC) += imx95-var-smarc-echo.dtb
+
 imx95-15x15-evk-pcie-dtbs = imx95-15x15-evk.dtb imx95-15x15-evk-pcie.dtbo
 dtb-$(CONFIG_ARCH_MXC) += imx95-15x15-evk-pcie.dtb
 
