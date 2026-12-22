@@ -6,7 +6,7 @@
 
 /dts-v1/;
 
-#include "imx8mn-var-som-symphony.dts"
+#include "imx8mn-var-som-symphony-2.0.dts"
 
 / {
 	model = "Variscite VAR-SOM-MX8M-NANO Jailhouse Root on Symphony-Board";
