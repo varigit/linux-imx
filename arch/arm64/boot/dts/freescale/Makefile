@@ -254,42 +254,57 @@ dtb-$(CONFIG_ARCH_MXC) += imx8mn-ab2.dtb imx8mn-ddr3l-ab2.dtb imx8mn-ddr4-ab2.dt
 dtb-$(CONFIG_ARCH_MXC) += imx8mn-evk-iqaudio-dacplus.dtb imx8mn-evk-iqaudio-dacpro.dtb imx8mn-evk-hifiberry-dacplus.dtb \
 			  imx8mn-evk-hifiberry-dac2.dtb
 
-dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-symphony-2.0.dtb imx8mn-var-som-symphony-2.0-m7.dtb \
-			  imx8mn-var-som-symphony-2.0-root.dtb imx8mn-var-som-inmate.dtb
-
-imx8mn-var-som-symphony-1.x-dtbs := imx8mn-var-som-symphony-2.0.dtb imx8mn-var-som-symphony-1.x.dtbo
-imx8mn-var-som-symphony-1.x-m7-dtbs := imx8mn-var-som-symphony-2.0-m7.dtb imx8mn-var-som-symphony-1.x.dtbo
-imx8mn-var-som-symphony-1.x-root-dtbs := imx8mn-var-som-symphony-2.0-root.dtb imx8mn-var-som-symphony-1.x.dtbo
+# Symphony 2.0 carrier bases.
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-symphony-2.0.dtb
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-symphony-2.0-m7.dtb
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-symphony-2.0-root.dtb
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-inmate.dtb
 
 imx8mn-var-som-1.x-symphony-2.0-dtbs := imx8mn-var-som-symphony-2.0.dtb imx8mn-var-som-1.x.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-1.x-symphony-2.0.dtb
+
 imx8mn-var-som-1.x-symphony-2.0-m7-dtbs := imx8mn-var-som-symphony-2.0-m7.dtb imx8mn-var-som-1.x.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-1.x-symphony-2.0-m7.dtb
+
 imx8mn-var-som-1.x-symphony-2.0-root-dtbs := imx8mn-var-som-symphony-2.0-root.dtb imx8mn-var-som-1.x.dtbo
-imx8mn-var-som-1.x-symphony-1.x-dtbs := imx8mn-var-som-symphony-2.0.dtb imx8mn-var-som-symphony-1.x.dtbo imx8mn-var-som-1.x.dtbo
-imx8mn-var-som-1.x-symphony-1.x-m7-dtbs := imx8mn-var-som-symphony-2.0-m7.dtb imx8mn-var-som-symphony-1.x.dtbo imx8mn-var-som-1.x.dtbo
-imx8mn-var-som-1.x-symphony-1.x-root-dtbs := imx8mn-var-som-symphony-2.0-root.dtb imx8mn-var-som-symphony-1.x.dtbo imx8mn-var-som-1.x.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-1.x-symphony-2.0-root.dtb
 
 imx8mn-var-som-wbe-symphony-2.0-dtbs := imx8mn-var-som-symphony-2.0.dtb imx8mn-var-som-wbe.dtbo
-imx8mn-var-som-wbe-symphony-2.0-m7-dtbs := imx8mn-var-som-symphony-2.0-m7.dtb imx8mn-var-som-wbe.dtbo
-imx8mn-var-som-wbe-symphony-2.0-root-dtbs := imx8mn-var-som-symphony-2.0-root.dtb imx8mn-var-som-wbe.dtbo
-imx8mn-var-som-wbe-symphony-1.x-dtbs := imx8mn-var-som-symphony-2.0.dtb imx8mn-var-som-symphony-1.x.dtbo imx8mn-var-som-wbe.dtbo
-imx8mn-var-som-wbe-symphony-1.x-m7-dtbs := imx8mn-var-som-symphony-2.0-m7.dtb imx8mn-var-som-symphony-1.x.dtbo imx8mn-var-som-wbe.dtbo
-imx8mn-var-som-wbe-symphony-1.x-root-dtbs := imx8mn-var-som-symphony-2.0-root.dtb imx8mn-var-som-symphony-1.x.dtbo imx8mn-var-som-wbe.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-wbe-symphony-2.0.dtb
 
-dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-symphony-1.x.dtb \
-			  imx8mn-var-som-symphony-1.x-m7.dtb \
-			  imx8mn-var-som-symphony-1.x-root.dtb \
-			  imx8mn-var-som-1.x-symphony-2.0.dtb \
-			  imx8mn-var-som-1.x-symphony-2.0-m7.dtb \
-			  imx8mn-var-som-1.x-symphony-2.0-root.dtb \
-			  imx8mn-var-som-wbe-symphony-2.0.dtb \
-			  imx8mn-var-som-wbe-symphony-2.0-m7.dtb \
-			  imx8mn-var-som-wbe-symphony-2.0-root.dtb \
-			  imx8mn-var-som-1.x-symphony-1.x.dtb \
-			  imx8mn-var-som-1.x-symphony-1.x-m7.dtb \
-			  imx8mn-var-som-1.x-symphony-1.x-root.dtb \
-			  imx8mn-var-som-wbe-symphony-1.x.dtb \
-			  imx8mn-var-som-wbe-symphony-1.x-m7.dtb \
-			  imx8mn-var-som-wbe-symphony-1.x-root.dtb
+imx8mn-var-som-wbe-symphony-2.0-m7-dtbs := imx8mn-var-som-symphony-2.0-m7.dtb imx8mn-var-som-wbe.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-wbe-symphony-2.0-m7.dtb
+
+imx8mn-var-som-wbe-symphony-2.0-root-dtbs := imx8mn-var-som-symphony-2.0-root.dtb imx8mn-var-som-wbe.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-wbe-symphony-2.0-root.dtb
+
+# Carrier 1.x must not inherit the Symphony 2.1 PHY/mux configuration.
+imx8mn-var-som-symphony-1.x-dtbs := imx8mn-var-som-symphony-2.0.dtb imx8mn-var-som-symphony-1.x.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-symphony-1.x.dtb
+
+imx8mn-var-som-symphony-1.x-m7-dtbs := imx8mn-var-som-symphony-2.0-m7.dtb imx8mn-var-som-symphony-1.x.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-symphony-1.x-m7.dtb
+
+imx8mn-var-som-symphony-1.x-root-dtbs := imx8mn-var-som-symphony-2.0-root.dtb imx8mn-var-som-symphony-1.x.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-symphony-1.x-root.dtb
+
+imx8mn-var-som-1.x-symphony-1.x-dtbs := imx8mn-var-som-1.x-symphony-2.0.dtb imx8mn-var-som-symphony-1.x.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-1.x-symphony-1.x.dtb
+
+imx8mn-var-som-1.x-symphony-1.x-m7-dtbs := imx8mn-var-som-1.x-symphony-2.0-m7.dtb imx8mn-var-som-symphony-1.x.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-1.x-symphony-1.x-m7.dtb
+
+imx8mn-var-som-1.x-symphony-1.x-root-dtbs := imx8mn-var-som-1.x-symphony-2.0-root.dtb imx8mn-var-som-symphony-1.x.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-1.x-symphony-1.x-root.dtb
+
+imx8mn-var-som-wbe-symphony-1.x-dtbs := imx8mn-var-som-wbe-symphony-2.0.dtb imx8mn-var-som-symphony-1.x.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-wbe-symphony-1.x.dtb
+
+imx8mn-var-som-wbe-symphony-1.x-m7-dtbs := imx8mn-var-som-wbe-symphony-2.0-m7.dtb imx8mn-var-som-symphony-1.x.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-wbe-symphony-1.x-m7.dtb
+
+imx8mn-var-som-wbe-symphony-1.x-root-dtbs := imx8mn-var-som-wbe-symphony-2.0-root.dtb imx8mn-var-som-symphony-1.x.dtbo
+dtb-$(CONFIG_ARCH_MXC) += imx8mn-var-som-wbe-symphony-1.x-root.dtb
 
 dtb-$(CONFIG_ARCH_MXC) += imx8mp-evk.dtb imx8mp-evk-rm67191.dtb imx8mp-evk-it6263-lvds-dual-channel.dtb \
 			  imx8mp-evk-pcie-ep.dtb  imx8mp-evk-rpmsg.dtb imx8mp-evk-ecspi-slave.dtb \
