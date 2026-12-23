@@ -275,7 +275,7 @@
 			ov5640_ep: endpoint {
 				remote-endpoint = <&mipi1_sensor_ep>;
 				data-lanes = <1 2>;
-				clocks-lanes = <0>;
+				clock-lanes = <0>;
 			};
 		};
 	};
