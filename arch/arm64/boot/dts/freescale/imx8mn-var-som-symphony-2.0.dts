@@ -350,10 +350,10 @@
 		status = "okay";
 
 		/*
-		* RGB_SEL
-		* output-lo: Configure mux for VAR-SOMs LVDS
-		* output-hi: Configure mux for VAR-SOM-MX91 RGB2LVDS
-		*/
+		 * RGB_SEL
+		 * output-lo: Configure mux for VAR-SOMs LVDS
+		 * output-hi: Configure mux for VAR-SOM-MX91 RGB2LVDS
+		 */
 		rgb_sel {
 			gpio-hog;
 			gpios = <7 GPIO_ACTIVE_HIGH>;
