@@ -210,6 +210,7 @@ struct rfcomm_dlc {
 #define RFCOMM_AUTH_REJECT  7
 #define RFCOMM_DEFER_SETUP  8
 #define RFCOMM_ENC_DROP     9
+#define RFCOMM_CLOSED       10
 
 /* Scheduling flags and events */
 #define RFCOMM_SCHED_WAKEUP 31
@@ -291,6 +292,8 @@ struct rfcomm_conninfo {
 	__u16 hci_handle;
 	__u8  dev_class[3];
 };
+
+int rfcomm_dlc_get_conninfo(struct rfcomm_dlc *d, struct rfcomm_conninfo *ci);
 
 #define RFCOMM_LM	0x03
 #define RFCOMM_LM_MASTER	0x0001
