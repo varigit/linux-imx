@@ -76,6 +76,16 @@ properties:
       L=operation state) (optional required).
     type: boolean
 
+  fsl,pre-perst-delay-ms:
+    description: |
+      Minimum time from restoration of endpoint power on resume until
+      the host asserts PERST#. On some boards, the endpoint's CLKREQ#
+      signal controls the clock generator outputs that supply the PCIe
+      reference clock to both the endpoint and the host PHY. The endpoint
+      may need time to request the clock before the host asserts PERST#.
+    default: 0
+    maximum: 1000
+
   host-wake-gpio:
     description: Should specify the GPIO for controlling the PCI bus device
       wake signal, used to wakeup the host processor. Default to active-low.
@@ -98,6 +108,16 @@ required:
 allOf:
   - $ref: /schemas/pci/snps,dw-pcie.yaml#
   - $ref: /schemas/pci/fsl,imx6q-pcie-common.yaml#
+  - if:
+      required:
+        - fsl,pre-perst-delay-ms
+    then:
+      properties:
+        compatible:
+          const: fsl,imx8mp-pcie
+      required:
+        - reset-gpio
+
   - if:
       properties:
         compatible:
