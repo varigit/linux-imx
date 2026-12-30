@@ -136,6 +136,7 @@ struct imx6_pcie_drvdata {
 struct imx6_pcie {
 	struct dw_pcie		*pci;
 	int			reset_gpio;
+	u32			pre_perst_delay_ms;
 	int			host_wake_irq;
 	bool			gpio_active_high;
 	bool			link_is_up;
@@ -1795,6 +1796,14 @@ static int imx6_pcie_resume_noirq(struct device *dev)
 			return ret;
 		imx6_pcie_msi_save_restore(imx6_pcie, false);
 	} else {
+		/*
+		 * Allow the endpoint to request the reference clock via
+		 * CLKREQ# before asserting PERST#. The host PHY needs this
+		 * clock for its PLL to lock.
+		 */
+		if (imx6_pcie->pre_perst_delay_ms)
+			msleep(imx6_pcie->pre_perst_delay_ms);
+
 		ret = imx6_pcie_host_init(pp);
 		if (ret)
 			return ret;
@@ -1915,6 +1924,8 @@ static int imx6_pcie_probe(struct platform_device *pdev)
 	imx6_pcie->gpio_active_high = of_property_read_bool(node,
 						"reset-gpio-active-high");
 	if (gpio_is_valid(imx6_pcie->reset_gpio)) {
+		of_property_read_u32(node, "fsl,pre-perst-delay-ms",
+				     &imx6_pcie->pre_perst_delay_ms);
 		ret = devm_gpio_request_one(dev, imx6_pcie->reset_gpio,
 				imx6_pcie->gpio_active_high ?
 					GPIOF_OUT_INIT_HIGH :
