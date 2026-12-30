@@ -180,6 +180,7 @@ struct imx_lut_data {
 struct imx_pcie {
 	struct dw_pcie		*pci;
 	struct gpio_desc	*reset_gpiod;
+	u32			pre_perst_delay_ms;
 	struct clk_bulk_data	*clks;
 	int			host_wake_irq;
 	int			num_clks;
@@ -1710,6 +1711,14 @@ static int imx_pcie_resume_noirq(struct device *dev)
 		if (ret)
 			return ret;
 	} else {
+		/*
+		 * Allow the endpoint to request the reference clock via
+		 * CLKREQ# before asserting PERST#. The host PHY needs this
+		 * clock for its PLL to lock.
+		 */
+		if (imx_pcie->pre_perst_delay_ms)
+			msleep(imx_pcie->pre_perst_delay_ms);
+
 		ret = dw_pcie_resume_noirq(imx_pcie->pci);
 		/*
 		 * PLL lock might be failed on i.MX95 and i.MX94 randomly in
@@ -1934,6 +1943,9 @@ static int imx_pcie_probe(struct platform_device *pdev)
 		return dev_err_probe(dev, PTR_ERR(imx_pcie->reset_gpiod),
 				     "unable to get reset gpio\n");
 	gpiod_set_consumer_name(imx_pcie->reset_gpiod, "PCIe reset");
+	if (imx_pcie->reset_gpiod)
+		of_property_read_u32(node, "fsl,pre-perst-delay-ms",
+				     &imx_pcie->pre_perst_delay_ms);
 
 	/* Fetch clocks */
 	imx_pcie->num_clks = devm_clk_bulk_get_all(dev, &imx_pcie->clks);
